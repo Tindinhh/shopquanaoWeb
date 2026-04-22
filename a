@@ -1,0 +1,149 @@
+[1mdiff --git a/cart.html b/cart.html[m
+[1mindex 80b50be..cc3be55 100644[m
+[1m--- a/cart.html[m
+[1m+++ b/cart.html[m
+[36m@@ -5,7 +5,7 @@[m
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">[m
+     <meta name="description" content="">[m
+     <meta name="author" content="">[m
+[31m-    <title>Giỏ hàng | Thao-Shopper</title>[m
+[32m+[m[32m    <title>Giỏ hàng | Tinn-Shopper</title>[m
+     <link href="css/bootstrap.min.css" rel="stylesheet">[m
+     <link href="css/font-awesome.min.css" rel="stylesheet">[m
+     <link href="css/prettyPhoto.css" rel="stylesheet">[m
+[36m@@ -443,7 +443,7 @@[m
+ 		<div class="footer-bottom">[m
+ 			<div class="container">[m
+ 				<div class="row">[m
+[31m-					<p class="pull-left">Copyright © 2021 Thao-Shopper Inc. All rights reserved.</p>[m
+[32m+[m					[32m<p class="pull-left">Copyright © 2021 Tinn-Shopper Inc. All rights reserved.</p>[m
+ 					<p class="pull-right">Redesigned by <span><a target="_blank" href="https://www.facebook.com/rikkeiacademy.vn">Rikkei Academy</a></span></p>[m
+ 				</div>[m
+ 			</div>[m
+[1mdiff --git a/checkout.html b/checkout.html[m
+[1mindex 2cd8019..1d4a70b 100644[m
+[1m--- a/checkout.html[m
+[1m+++ b/checkout.html[m
+[36m@@ -5,7 +5,7 @@[m
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">[m
+     <meta name="description" content="">[m
+     <meta name="author" content="">[m
+[31m-    <title>Thanh toán | Thao-Shopper</title>[m
+[32m+[m[32m    <title>Thanh toán | Tinn-Shopper</title>[m
+     <link href="css/bootstrap.min.css" rel="stylesheet">[m
+     <link href="css/font-awesome.min.css" rel="stylesheet">[m
+     <link href="css/prettyPhoto.css" rel="stylesheet">[m
+[36m@@ -502,7 +502,7 @@[m
+ 		<div class="footer-bottom">[m
+ 			<div class="container">[m
+ 				<div class="row">[m
+[31m-					<p class="pull-left">Copyright © 2021 Thao-Shopper Inc. All rights reserved.</p>[m
+[32m+[m					[32m<p class="pull-left">Copyright © 2021 Tinn-Shopper Inc. All rights reserved.</p>[m
+ 					<p class="pull-right">Redesigned by <span><a target="_blank" href="https://www.facebook.com/rikkeiacademy.vn">Rikkei Academy</a></span></p>[m
+ 				</div>[m
+ 			</div>[m
+[1mdiff --git a/contact-us.html b/contact-us.html[m
+[1mindex 6fdbdcf..75cfbb3 100644[m
+[1m--- a/contact-us.html[m
+[1m+++ b/contact-us.html[m
+[36m@@ -5,7 +5,7 @@[m
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">[m
+     <meta name="description" content="">[m
+     <meta name="author" content="">[m
+[31m-    <title>Liên lạc | Thao-Shopper</title>[m
+[32m+[m[32m    <title>Liên lạc | Tinn-Shopper</title>[m
+     <link href="css/bootstrap.min.css" rel="stylesheet">[m
+     <link href="css/font-awesome.min.css" rel="stylesheet">[m
+     <link href="css/prettyPhoto.css" rel="stylesheet">[m
+[36m@@ -148,7 +148,7 @@[m
+ 	    			<div class="contact-info">[m
+ 	    				<h2 class="title text-center">Thông tin liên lạc</h2>[m
+ 	    				<address>[m
+[31m-	    					<p>Công ty Thao-Shopper</p>[m
+[32m+[m	[41m    [m					[32m<p>Công ty Tinn-Shopper</p>[m
+ 							<p> 24C đường Phan Đăng Lưu, Phường 6</p>[m
+ 							<p>Quận Bình Thạnh, Thành phố Hồ Chí Minh</p>[m
+ 							<p>Mobile: 0862 069 233</p>[m
+[36m@@ -183,7 +183,7 @@[m
+ 		<div class="footer-bottom">[m
+ 			<div class="container">[m
+ 				<div class="row">[m
+[31m-					<p class="pull-left">Copyright © 2021 Thao-Shopper Inc. All rights reserved.</p>[m
+[32m+[m					[32m<p class="pull-left">Copyright © 2021 Tinn-Shopper Inc. All rights reserved.</p>[m
+ 					<p class="pull-right">Redesigned by <span><a target="_blank" href="https://www.facebook.com/rikkeiacademy.vn">Rikkei Academy</a></span></p>[m
+ 				</div>[m
+ 			</div>[m
+[1mdiff --git a/index.html b/index.html[m
+[1mindex 6b3199c..e49147d 100644[m
+[1m--- a/index.html[m
+[1m+++ b/index.html[m
+[36m@@ -32,8 +32,8 @@[m
+ 					<div class="col-sm-6">[m
+ 						<div class="contactinfo">[m
+ 							<ul class="nav nav-pills">[m
+[31m-								<li><a href="#"><i class="fa fa-phone"></i> 0862 069 233</a></li>[m
+[31m-								<li><a href="#"><i class="fa fa-envelope"></i> academy@rikkeisoft.com</a></li>[m
+[32m+[m								[32m<li><a href="#"><i class="fa fa-phone"></i> 0342 464 309</a></li>[m
+[32m+[m								[32m<li><a href="#"><i class="fa fa-envelope"></i> tindinh789aa@gmail.com</a></li>[m
+ 							</ul>[m
+ 						</div>[m
+ 					</div>[m
+[36m@@ -127,9 +127,9 @@[m
+ 						<div class="carousel-inner">[m
+ 							<div class="item active">[m
+ 								<div class="col-sm-6">[m
+[31m-									<h1><span>E</span>-SHOPPER</h1>[m
+[32m+[m									[32m<h1><span>Tinn</span>-SHOPPER</h1>[m
+ 									<h2>Website thương mại điện tử</h2>[m
+[31m-									<p>Đến với Thao-Shopper, bạn sẽ có rất nhiều lựa chọn thật thời trang, phong cách cho chính mình để làm phong phú tủ đồ của các bạn. </p>[m
+[32m+[m									[32m<p>Đến với Tinn-Shopper, bạn sẽ có rất nhiều lựa chọn thật thời trang, phong cách cho chính mình để làm phong phú tủ đồ của các bạn. </p>[m
+ 									<button type="button" class="btn btn-default get">Chọn lựa ngay</button>[m
+ 								</div>[m
+ 								<div class="col-sm-6">[m
+[36m@@ -141,7 +141,7 @@[m
+ 								<div class="col-sm-6">[m
+ 									<h1><span>E</span>-SHOPPER</h1>[m
+ 									<h2>Website thương mại điện tử</h2>[m
+[31m-									<p>Đến với Thao-Shopper, bạn sẽ có rất nhiều lựa chọn thật thời trang, phong cách cho chính mình để làm phong phú tủ đồ của các bạn. </p>[m
+[32m+[m									[32m<p>Đến với Tin-Shopper, bạn sẽ có rất nhiều lựa chọn thật thời trang, phong cách cho chính mình để làm phong phú tủ đồ của các bạn. </p>[m
+ 									<button type="button" class="btn btn-default get">Chọn lựa ngay</button>[m
+ 								</div>[m
+ 								<div class="col-sm-6">[m
+[36m@@ -154,7 +154,7 @@[m
+ 								<div class="col-sm-6">[m
+ 									<h1><span>E</span>-SHOPPER</h1>[m
+ 									<h2>Website thương mại điện tử</h2>[m
+[31m-									<p>Đến với Thao-Shopper, bạn sẽ có rất nhiều lựa chọn thật thời trang, phong cách cho chính mình để làm phong phú tủ đồ của các bạn. </p>[m
+[32m+[m									[32m<p>Đến với Tinn-Shopper, bạn sẽ có rất nhiều lựa chọn thật thời trang, phong cách cho chính mình để làm phong phú tủ đồ của các bạn. </p>[m
+ 									<button type="button" class="btn btn-default get">Chọn lựa ngay</button>[m
+ 								</div>[m
+ 								<div class="col-sm-6">[m
+[36m@@ -190,7 +190,7 @@[m
+ 									<h4 class="panel-title">[m
+ 										<a data-toggle="collapse" data-parent="#accordian" href="#sportswear">[m
+ 											<span class="badge pull-right"><i class="fa fa-plus"></i></span>[m
+[31m-											Quần áo thể thao[m
+[32m+[m											[32mQuần áo thể Tinn[m
+ 										</a>[m
+ 									</h4>[m
+ 								</div>[m
+[36m@@ -696,7 +696,7 @@[m
+ 		<div class="footer-bottom">[m
+ 			<div class="container">[m
+ 				<div class="row">[m
+[31m-					<p class="pull-left">Copyright © 2021 Thao-Shopper Inc. All rights reserved.</p>[m
+[32m+[m					[32m<p class="pull-left">Copyright © 2021 Tinn-Shopper Inc. All rights reserved.</p>[m
+ 					<p class="pull-right">Redesigned by <span><a target="_blank" href="https://www.facebook.com/rikkeiacademy.vn">Rikkei Academy</a></span></p>[m
+ 				</div>[m
+ 			</div>[m
+[1mdiff --git a/re-shop-web-ui-main/contact-us.html b/re-shop-web-ui-main/contact-us.html[m
+[1mindex 2a2854e..3f8d576 100644[m
+[1m--- a/re-shop-web-ui-main/contact-us.html[m
+[1m+++ b/re-shop-web-ui-main/contact-us.html[m
+[36m@@ -5,7 +5,7 @@[m
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">[m
+     <meta name="description" content="">[m
+     <meta name="author" content="">[m
+[31m-    <title>Liên lạc | RE-Shopper</title>[m
+[32m+[m[32m    <title>Liên lạc | Tinn-Shopper</title>[m
+     <l
